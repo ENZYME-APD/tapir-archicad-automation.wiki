@@ -25,4 +25,5 @@ Existing folders:
 - Move the Add-On code from `archicad-api-dev` to `archicad-api`. → [@kovacsv](https://github.com/kovacsv)
 - Move the Grasshopper plugin binaries to the `grasshopper-plugin` folder.
 - Update `README.md` according to the new structure (fix all file links).
+- Move all issues from the `archicad-api-dev` to `archicad-api`.
 - Rename the repository to the new name, and fix all website and other links. → [@JBENEITEZ](https://github.com/JBENEITEZ)
