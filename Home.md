@@ -1,4 +1,4 @@
-Welcome to the archicad-api wiki!
+Welcome to the tapir-archicad-automation wiki!
 
 ### Guidelines
 
