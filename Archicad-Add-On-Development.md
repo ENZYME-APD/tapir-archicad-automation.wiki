@@ -68,3 +68,7 @@ Functions to implement:
 ### Register the new command
 
 Open the `Sources/AddOn/AddOnMain.cpp` file, and add the new command in the `Initialize` function.
+
+### Update the documentation
+
+TODO.
