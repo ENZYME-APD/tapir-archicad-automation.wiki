@@ -93,4 +93,9 @@ Open the `Sources/AddOn/AddOnMain.cpp` file, and add the new command in the `Ini
 
 ## Update the documentation
 
-TODO: Add documentation instructions.
+The documentation for the Add-On is in this folder: `docs\archicad-addon`. When implementing or modifying a command, the documentation needs to be updated.
+
+- If you modified common schema definitions, update the `common_schema_definitions.js` file with the content of the schema definitions from the `SchemaDefinitions.cpp` file.
+- If you added a new command, add it to the `command_definitions.js` file.
+  - By following the pattern in that file fill out the name, the description, the input and the output fields.
+  - The version number means the current version of the Add-On. You can find this information in the [Sources/AddOn/AddOnVersion.hpp](https://github.com/ENZYME-APD/tapir-archicad-automation/blob/main/archicad-addon/Sources/AddOn/AddOnVersion.hpp) file.
