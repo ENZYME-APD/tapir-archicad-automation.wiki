@@ -91,6 +91,10 @@ As you can see it can reference another definitions from this file, and builds u
 
 Open the `Sources/AddOn/AddOnMain.cpp` file, and add the new command in the `Initialize` function.
 
+## Test the command
+
+You can simply modify the `Examples/test.py` file to call your command, and check if it works correctly.
+
 ## Update the documentation
 
 The documentation for the Add-On is in the `docs\archicad-addon` folder. When implementing or modifying a command, the documentation needs to be updated.
