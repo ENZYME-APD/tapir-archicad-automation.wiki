@@ -65,10 +65,12 @@ Functions to implement:
 - **Execute** (mandatory)
   - This is the function that does the actual command.
 
+TODO: Explain schema definitions.
+
 ### Register the new command
 
 Open the `Sources/AddOn/AddOnMain.cpp` file, and add the new command in the `Initialize` function.
 
 ### Update the documentation
 
-TODO.
+TODO: Add documentation instructions.
