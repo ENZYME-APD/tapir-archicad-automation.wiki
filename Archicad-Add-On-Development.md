@@ -1,15 +1,15 @@
 Here you can find some information about contributing to the Tapir Additional JSON Commands Archicad Add-On.
 
-## How to contribute?
+# How to contribute?
 
 - It's recommended to validate your idea with the community. You can also check the [list of command requests](https://github.com/orgs/ENZYME-APD/projects/4/views/12).
 - Create your own fork of the [tapir-archicad-automation](https://github.com/ENZYME-APD/tapir-archicad-automation) repository.
 - Create a branch on your fork for the contribution. Ideally every feature or bug fix should have a separate branch..
 - When you are ready with the implementation, open a Pull Request targeting the main branch of the repository.
 
-## How to build the Add-On?
+# How to build the Add-On?
 
-### Install prerequisites
+## Install prerequisites
 
 You should install some prerequisites to build the Add-On:
 - [Visual Studio 2019 or later](https://visualstudio.microsoft.com/downloads).
@@ -17,18 +17,18 @@ You should install some prerequisites to build the Add-On:
 - [CMake](https://cmake.org) for generating the project file (3.16+).
 - [Python](https://www.python.org) for resource compilation (2.7+ or 3.8+).
 
-### Build the Add-On
+## Build the Add-On
 
 - Generate the project with cmake.
   - During configuration you only have to set the path of the Archicad API Development Kit.
   - On Windows you can use the latest Visual Studio, but make sure that you set the platform toolset to v142.
 - Open the generated project, and build the Add-On.
 
-## How to add a new command?
+# How to add a new command?
 
 Every command should have a separate class inherited from `CommandBase`. Command classes are organized by categories (like Project Commands, Element Commands, etc.) in files. If you don't find a matching category for your new command, feel free to create a new file.
 
-### Create a command class
+## Create a command class
 
 A typical command looks like this:
 ```cpp
@@ -46,7 +46,7 @@ public:
 };
 ```
 
-### Implement the functions of the class
+## Implement the functions of the class
 
 Functions to implement:
 - **GetName** (mandatory)
@@ -67,10 +67,10 @@ Functions to implement:
 
 TODO: Explain schema definitions.
 
-### Register the new command
+## Register the new command
 
 Open the `Sources/AddOn/AddOnMain.cpp` file, and add the new command in the `Initialize` function.
 
-### Update the documentation
+## Update the documentation
 
 TODO: Add documentation instructions.
