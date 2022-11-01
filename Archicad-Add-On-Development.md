@@ -56,9 +56,9 @@ Functions to implement:
 
 ### How schema definitions work?
 
-The input and the response schema is a [standard JSON schema](http://json-schema.org/). Sometimes it's effective to break the schema down to smaller logical building blocks that can be reused later. These are the schema definitions.
+The input and the response schema is a [standard JSON schema](http://json-schema.org/). Sometimes it's easier to break the schema down to smaller logical building blocks that can be reused later. These are the schema definitions.
 
-Let's see the response schema for the `GetSelectedElements` command. It returns a list of elements that sounds something useful for other commands, too. This is how the schema definition looks like:
+For example, let's see the response schema for the `GetSelectedElements` command. It returns a list of elements that sounds something useful for other commands, too. This is how the schema definition looks like:
 ```json
 {
     "type": "object",
@@ -85,7 +85,7 @@ Please not the `$ref` tag. It means that it references a common schema. If you t
 }
 ```
 
-As you can see it can reference another definitions from this file, and builds up the definition recursively. The common schema definition file can be a collection of every schema definition that can be reused from commands.
+As you can see it can reference another definitions from this file, and builds up the definition recursively. The common schema definition file can be a collection of every schema definition that can be used from commands.
 
 ## Register the new command
 
