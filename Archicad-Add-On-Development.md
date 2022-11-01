@@ -19,7 +19,7 @@ You should install some prerequisites to build the Add-On:
 
 ## Build the Add-On
 
-You can find the source of the Add-On in the `archicad-addon` folder.
+You can find the source code of the Add-On in the `archicad-addon` folder.
 
 - Generate the project with cmake.
   - During configuration you only have to set the path of the Archicad API Development Kit.
