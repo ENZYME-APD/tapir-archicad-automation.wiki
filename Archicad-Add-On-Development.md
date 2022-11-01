@@ -4,7 +4,7 @@ Here you can find some information about contributing to the Tapir Additional JS
 
 - It's recommended to validate your idea with the community. You can also check the [list of command requests](https://github.com/orgs/ENZYME-APD/projects/4/views/12).
 - Create your own fork of the [tapir-archicad-automation](https://github.com/ENZYME-APD/tapir-archicad-automation) repository.
-- Create a branch on your fork for the contribution. Ideally every feature or bug fix should have a separate branch..
+- Create a branch on your fork for the contribution. Ideally every feature or bug fix should have a separate branch.
 - When you are ready with the implementation, open a Pull Request targeting the main branch of the repository.
 
 # How to build the Add-On?
@@ -21,7 +21,7 @@ You should install some prerequisites to build the Add-On:
 
 - Generate the project with cmake.
   - During configuration you only have to set the path of the Archicad API Development Kit.
-  - On Windows you can use the latest Visual Studio, but make sure that you set the platform toolset to v142.
+  - On Windows you can use the latest Visual Studio, but make sure to set the platform toolset to v142.
 - Open the generated project, and build the Add-On.
 
 # How to add a new command?
