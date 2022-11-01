@@ -49,23 +49,17 @@ public:
 ## Implement the functions of the class
 
 Functions to implement:
-- **GetName** (mandatory)
-  - Returns the name of the command.
-  - Try to be consistent with the names of the already existing ones.
-- **GetSchemaDefinitions** (optional)
-  - Returns the schema definitions.
-  - In a JSON schema it's possible to define some parts of the schema, and reference it later from another schema.
-  - Must be implemented only if either the input or response schema references schema definitions.
-- **GetInputParametersSchema** (optional)
-  - Defines the JSON schema of input parameters.
-  - Must be implemented only if the command has input parameters.
-- **GetResponseSchema** (optional)
-  - Defines the JSON schema of response parameters.
-  - Must be implemented only if the command has response parameters.
-- **Execute** (mandatory)
-  - This is the function that does the actual command.
+- **GetName** (mandatory): Returns the name of the command.
+- **GetSchemaDefinitions** (optional): Returns the schema definitions if needed.
+- **GetInputParametersSchema** (optional): Returns the schema for the input parameters if there are any.
+- **GetResponseSchema** (optional): Returns the schema for the result parameters if there are any.
+- **Execute** (mandatory): This is the function that does the actual job.
 
-TODO: Explain schema definitions.
+### How schema definitions work?
+
+The input and the response schema is a [standard JSON schema](http://json-schema.org/). Sometimes it's effective to break the schema down to smaller logical units that can be reused later, these are the schema definitions.
+
+TODO: example. 
 
 ## Register the new command
 
