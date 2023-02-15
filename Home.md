@@ -2,7 +2,8 @@ Welcome to the tapir-archicad-automation wiki!
 
 ### Development guidelines
 
-- [[Archicad Add-On Development]]
+- [[Release process]]
+- [[Archicad Add-On development]]
 
 ### Planning documents
 
