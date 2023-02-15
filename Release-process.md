@@ -1,3 +1,5 @@
+_This document is in proposal state at the moment._
+
 # Versioning
 
 All three packages has the same version. The version number builds up from three parts:
