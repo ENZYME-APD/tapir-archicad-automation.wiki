@@ -4,7 +4,3 @@ Welcome to the tapir-archicad-automation wiki!
 
 - [[Release process]]
 - [[Archicad Add-On development]]
-
-### Planning documents
-
-- [[GitHub repository restructure]]
