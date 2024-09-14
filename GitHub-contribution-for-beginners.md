@@ -27,7 +27,7 @@ Open GitHub Desktop, and clone your fork. When the cloning is finished, switch t
 
 # Make your changes to the code
 
-Modify the code base according to your needs. When you are ready, open GitHub Desktop to see all the changes you've made. If you are satisfied with the changes click on commit, and then push. You can change code, commit and push as many times you want.
+Modify the code base according to your needs. When you are ready, open GitHub Desktop to see all the changes you've made. If you are satisfied with the changes click on commit, and then push. You can commit and push as many times you want.
 
 ![image](https://github.com/user-attachments/assets/38a95078-943f-4b53-8470-ebb8ec21e692)
 
