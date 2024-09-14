@@ -95,15 +95,8 @@ Open the `Sources/AddOn/AddOnMain.cpp` file, and add the new command in the `Ini
 
 ## Test the command
 
-You can simply modify the `Examples/test.py` file to call your command, and check if it works correctly.
+You can simply add a new file to the `Examples` folder that calls your command, and check if it works correctly.
 
 ## Update the documentation
 
-The documentation for the Add-On is in the `docs\archicad-addon` folder. When implementing or modifying a command, the documentation needs to be updated.
-
-- If you modified common schema definitions, update the `common_schema_definitions.js` file with the content of the schema definitions from the `SchemaDefinitions.cpp` file.
-- If you added a new command, add it to the `command_definitions.js` file.
-  - By following the pattern in that file fill out the name, the description, the input and the output fields.
-  - The version number means the current version of the Add-On. You can find this information in the [Sources/AddOn/AddOnVersion.hpp](https://github.com/ENZYME-APD/tapir-archicad-automation/blob/main/archicad-addon/Sources/AddOn/AddOnVersion.hpp) file.
-
-The documentation is published automatically, you don't have to do anything else.
+Start Archicad, and run the `Examples/generate_documentation.py` script that updates the documentation with the new command. The documentation will be published automatically, you don't have to do anything else.
