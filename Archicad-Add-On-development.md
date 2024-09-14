@@ -1,30 +1,21 @@
 Here you can find some information about contributing to the Tapir Additional JSON Commands Archicad Add-On.
 
-# How to contribute?
-
-- It's recommended to validate your idea with the community. You can also check the [list of command requests](https://github.com/orgs/ENZYME-APD/projects/4/views/12).
-- Create your own fork of the [tapir-archicad-automation](https://github.com/ENZYME-APD/tapir-archicad-automation) repository.
-- Create a branch on your fork for the contribution. Ideally every feature or bug fix should have a separate branch.
-- When you are ready with the implementation, open a Pull Request targeting the main branch of the repository.
-
 # How to build the Add-On?
 
 ## Install prerequisites
 
 You should install some prerequisites to build the Add-On:
-- [Visual Studio 2019 or later](https://visualstudio.microsoft.com/downloads).
+- Windows:
+  - [Visual Studio](https://visualstudio.microsoft.com/downloads) (latest version is fine, but make sure that the v142 platform toolset is installed).
+- macOS:
+  - [Xcode](https://developer.apple.com/xcode) (latest version is fine).
 - [Archicad API Development Kit](https://archicadapi.graphisoft.com) for the target Archicad version.
 - [CMake](https://cmake.org) for generating the project file (3.16+).
 - [Python](https://www.python.org) for resource compilation (2.7+ or 3.8+).
 
 ## Build the Add-On
 
-You can find the source code of the Add-On in the `archicad-addon` folder.
-
-- Generate the project with cmake.
-  - During configuration you only have to set the path of the Archicad API Development Kit.
-  - On Windows you can use the latest Visual Studio, but make sure to set the platform toolset to v142.
-- Open the generated project, and build the Add-On.
+On Windows, simply run the `Tools/build_all_win.bat` script. This will download all the requires API Development Kits, and will build the Add-On for all relevant Archicad versions. On Mac, you need to download the API Development Kit, and generate the project with CMake.
 
 # How to add a new command?
 
