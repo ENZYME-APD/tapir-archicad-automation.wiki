@@ -1,6 +1,10 @@
 Welcome to the developer documentation of Tapir!
 
-### Development guidelines
+### Contribution guidelines
+
+- [[GitHub contribution for beginners]]
+- [[Archicad Add-On development]]
+
+### Release guidelines
 
 - [[Release process]]
-- [[Archicad Add-On development]]
