@@ -88,6 +88,15 @@ Open the `Sources/AddOn/AddOnMain.cpp` file, and add the new command in the `Ini
 
 You can simply add a new file to the `Examples` folder that calls your command, and check if it works correctly.
 
+## Regression tests
+
+Before creating pull request, please **always execute the regression tests**. To do that simply start Archicad and run the `Test/test_examples.py` script.
+That script runs all example scripts from `Examples` folder and compares the output to the presaved expected outputs.
+
+Note, in case you updated or fixed a command or an example script the output may differ the expected output. In that case simply commit the changes of the expected output files.
+
 ## Update the documentation
 
 Start Archicad, and run the `Examples/generate_documentation.py` script that updates the documentation with the new command. The documentation will be published automatically, you don't have to do anything else.
+
+As executing `Examples/generate_documentation.py` is also part of regression testing the examples, you don't have to care about updating the documentation anymore.
