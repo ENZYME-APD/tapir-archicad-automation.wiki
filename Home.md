@@ -1,4 +1,4 @@
-Welcome to the tapir-archicad-automation wiki!
+Welcome to the developer documentation of Tapir!
 
 ### Development guidelines
 
