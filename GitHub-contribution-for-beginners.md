@@ -3,7 +3,7 @@ This document helps you through your first contribution.
 # Preparation
 
 - [Create a GitHub account.](https://github.com) You will need this to contribute.
-- [Download GitHub Desktop here.](https://github.com/apps/desktop) This is the official desktop client for GitHub. I recommend using this for beginners, since it's very easy to use, and seamlessly works together with GitHub.
+- [Download GitHub Desktop.](https://github.com/apps/desktop) This is the official desktop client for GitHub. I recommend using this for beginners, since it's very easy to use, and seamlessly works together with GitHub.
 
 # Create a fork
 
