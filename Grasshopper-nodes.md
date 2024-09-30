@@ -1,95 +1,33 @@
 # General
 
-## SelectArchicad
+## ConnectArchicad
 
-**Icon:**
+## GetAddOnVersion
 
-**Description:**
+## GetArchicadLocation
 
-**Inputs:**
+# Project
 
-**Outputs:**
-
-## ArchicadLocation
-
-**Icon:**
-
-**Description:**
-
-**Inputs:**
-
-**Outputs:**
-
-## ProjectInfo
-
-**Icon:**
-
-**Description:**
-
-**Inputs:**
-
-**Outputs:**
+## GetProjectInfo
 
 # Elements
 
-## SelectedElems
+## GetSelectedElements
 
-**Icon:**
+## GetElementsByType
 
-**Description:**
+## GetDetailsOfElements
 
-**Inputs:**
+## GetGDLParametersOfElements
 
-**Outputs:**
+## FindGDLParameterByName
 
-## ElemsByType
-
-**Icon:**
-
-**Description:**
-
-**Inputs:**
-
-**Outputs:**
-
-## WallDetails
-
-**Icon:**
-
-**Description:**
-
-**Inputs:**
-
-**Outputs:**
-
-## SetPropertyValues
-
-**Icon:**
-
-**Description:**
-
-**Inputs:**
-
-**Outputs:**
+## SetPropertyValuesOfElements
 
 # Properties
 
-## GetProperties
+## GetAllProperties
 
-**Icon:**
+## FindPropertyByName
 
-**Description:**
-
-**Inputs:**
-
-**Outputs:**
-
-## FindProperty
-
-**Icon:**
-
-**Description:**
-
-**Inputs:**
-
-**Outputs:**
+## FindPropertyByGuid
