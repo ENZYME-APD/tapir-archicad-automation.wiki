@@ -2,32 +2,30 @@
 
 ## ConnectArchicad
 
-## GetAddOnVersion
+## TapirVersion
 
-## GetArchicadLocation
+## ArchicadLocation
 
 # Project
 
-## GetProjectInfo
+## ProjectDetails
 
 # Elements
 
-## GetSelectedElements
+## SelectedElems
 
-## GetElementsByType
+## ElemsByType
 
-## GetDetailsOfElements
+## WallDetails
 
-## GetGDLParametersOfElements
+## ElemGDLParams
 
-## FindGDLParameterByName
+## GDLParamByName
 
-## SetPropertyValuesOfElements
+## SetPropertyValues
 
 # Properties
 
-## GetAllProperties
+# PropertyByName
 
-## FindPropertyByName
-
-## FindPropertyByGuid
+## PropertyByGuid
