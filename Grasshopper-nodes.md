@@ -8,9 +8,9 @@
   - SelectedElems
   - ElemsByType
   - WallDetails
-  - ElemGDLParams
-  - GDLParamByName
+  - ElemGDLParameters
   - SetPropertyValues
+  - Elems3DBoxes
 - Properties
   - PropertyByName
   - PropertyByGuid
