@@ -7,6 +7,7 @@
 - Elements
   - SelectedElems
   - ElemsByType
+  - ElemDetails
   - WallDetails
   - ElemGDLParameters
   - SetPropertyValues
