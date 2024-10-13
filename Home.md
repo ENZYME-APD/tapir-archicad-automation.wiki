@@ -4,11 +4,9 @@ Welcome to the developer documentation of Tapir!
 
 - [[Grasshopper nodes]]
 
-### Contribution guides
+### Developer guides
 
 - [[GitHub contribution for beginners]]
 - [[Archicad Add-On development]]
-
-### Release guidelines
-
 - [[Release process]]
+
